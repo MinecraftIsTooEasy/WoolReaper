@@ -1,0 +1,24 @@
+itemGroup.Wool Reaper=Wool Reaper
+
+item.select_stick.name=Selection Stick
+
+tile.woolreaper:wool_reaper.name=Wool Reaper
+
+container.wool_reaper=Wool Reaper
+
+chat.woolreaper.selection.incomplete=Selection incomplete. Left click point 1 and right click point 2 first.
+chat.woolreaper.selection.dimension_mismatch=Selection and machine must be in the same dimension.
+chat.woolreaper.selection.bound_y_ignored=Area bound (Y ignored): [%d,%d] -> [%d,%d]
+chat.woolreaper.selection.point1_set=Point 1 set: (%d, %d, %d)
+chat.woolreaper.selection.point2_set=Point 2 set: (%d, %d, %d)
+
+tooltip.woolreaper.selection.point1=Point 1: (%d, %d, %d)
+tooltip.woolreaper.selection.point1_unset=Point 1: Not set
+tooltip.woolreaper.selection.point2=Point 2: (%d, %d, %d)
+tooltip.woolreaper.selection.point2_unset=Point 2: Not set
+tooltip.woolreaper.selection.bounds=Bounds: [%d,%d] -> [%d,%d]
+hud.msg.woolreaper.waila.unbound=Area: Not bound
+hud.msg.woolreaper.waila.bound=Area: [%d,%d] -> [%d,%d] (Y ignored)
+
+woolreaper.emi.info.wool_reaper=Insert shears into the machine. After binding an area, it shears adult unsheared sheep every second and outputs wool to adjacent inventories.
+woolreaper.emi.info.select_stick=Left click a block to set point 1 and right click a block to set point 2. Hold Ctrl and right click a Wool Reaper to bind the current selection.

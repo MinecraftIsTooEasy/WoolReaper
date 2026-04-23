@@ -1,0 +1,24 @@
+itemGroup.Wool Reaper=羊毛机
+
+item.select_stick.name=选区棒
+
+tile.woolreaper:wool_reaper.name=羊毛机
+
+container.wool_reaper=羊毛机
+
+chat.woolreaper.selection.incomplete=选区不完整。请先左键设置点1，再右键设置点2。
+chat.woolreaper.selection.dimension_mismatch=选区和羊毛机必须在同一维度。
+chat.woolreaper.selection.bound_y_ignored=选区已绑定（忽略高度）: [%d,%d] -> [%d,%d]
+chat.woolreaper.selection.point1_set=已设置点1: (%d, %d, %d)
+chat.woolreaper.selection.point2_set=已设置点2: (%d, %d, %d)
+
+tooltip.woolreaper.selection.point1=点1: (%d, %d, %d)
+tooltip.woolreaper.selection.point1_unset=点1: 未设置
+tooltip.woolreaper.selection.point2=点2: (%d, %d, %d)
+tooltip.woolreaper.selection.point2_unset=点2: 未设置
+tooltip.woolreaper.selection.bounds=范围: [%d,%d] -> [%d,%d]
+hud.msg.woolreaper.waila.unbound=区域: 未绑定
+hud.msg.woolreaper.waila.bound=区域: [%d,%d] -> [%d,%d]（忽略高度）
+
+woolreaper.emi.info.wool_reaper=在机器内放入剪刀后生效。必须与容器相邻。绑定选区后，它每秒会剪一次区域内未剪毛的成年羊，并将羊毛输出到相邻容器。
+woolreaper.emi.info.select_stick=左键方块设置点1，右键方块设置点2。按住Ctrl右键羊毛机可将当前选区绑定到机器。
