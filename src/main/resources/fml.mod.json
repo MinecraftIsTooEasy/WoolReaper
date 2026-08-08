@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "id": "woolreaper",
+  "id": "${id}",
   "version": "${version}",
   "depends": {
     "fishmodloader": ">=3.4.2",
@@ -8,7 +8,7 @@
     "many-lib": ">=2.3.0"
   },
   "environment": "*",
-  "name": "Wool Reaper",
+  "name": "${name}",
   "description": "",
   "authors": [
     "Inf1nlty"
